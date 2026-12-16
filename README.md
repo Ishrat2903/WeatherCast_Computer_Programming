@@ -37,7 +37,7 @@ WeatherCast/
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone [https://github.com/Ishrat2903/WeatherCast_Computer_Programming/tree/main]
 ```
 
 **2. Navigate to the project folder**
@@ -50,6 +50,10 @@ cd WeatherCast
 
 ```bash
 pip install requests
+pip install os
+pip install json
+pip install datetime
+pip install tkinter
 ```
 
 Tkinter and the other libraries used are included with standard Python installations in typical setups.
